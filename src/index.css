@@ -1,5 +1,21 @@
 @import "tailwindcss";
 
+@theme {
+  --font-display: "Fraunces", Georgia, "Times New Roman", serif;
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+
+  --color-ink: #0d0c0a;
+  --color-panel: #131210;
+  --color-line: #292620;
+  --color-bone: #efe9dc;
+  --color-muted: #9c9482;
+  --color-brass: #c9a868;
+}
+
 html {
   scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-sans);
 }

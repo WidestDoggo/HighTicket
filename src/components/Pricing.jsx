@@ -3,18 +3,21 @@ import { MONTHLY_CHECKOUT_URL, LIFETIME_CHECKOUT_URL } from '../config.js'
 
 export default function Pricing() {
   return (
-    <section id="pricing" className="border-t border-zinc-900 bg-zinc-950 py-20 sm:py-28">
-      <div className="mx-auto max-w-5xl px-6">
-        <div className="mx-auto max-w-2xl text-center">
-          <h2 className="text-3xl font-extrabold tracking-tight text-white sm:text-4xl">
+    <section id="pricing" className="border-b border-line">
+      <div className="mx-auto max-w-6xl px-6 py-16 sm:py-24">
+        <div className="max-w-2xl">
+          <p className="text-xs font-semibold tracking-[0.25em] text-brass uppercase">
+            Membership
+          </p>
+          <h2 className="font-display mt-4 text-3xl font-light text-bone sm:text-4xl">
             Pick how you join
           </h2>
-          <p className="mt-4 text-lg text-zinc-400">
-            Same community, same coaching, same access. Pay monthly or once —
-            checkout runs through Whop and your Discord invite is instant.
+          <p className="mt-4 leading-relaxed text-muted">
+            Same community, same coaching, same access — pay monthly or once.
+            Checkout runs through Whop and your Discord invite is instant.
           </p>
         </div>
-        <div className="mx-auto mt-14 grid max-w-3xl gap-8 md:grid-cols-2">
+        <div className="mt-12 grid gap-6 md:grid-cols-2 lg:gap-8">
           <PricingCard
             tierName="Monthly"
             price="$97"

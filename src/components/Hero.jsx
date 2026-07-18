@@ -1,33 +1,49 @@
+const META = [
+  ['Live coaching', 'every week'],
+  ['Call reviews', 'every day'],
+  ['Discord access', 'instant'],
+]
+
 export default function Hero() {
   return (
-    <section className="relative overflow-hidden">
-      <div
-        className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_top,rgba(251,191,36,0.12),transparent_60%)]"
-        aria-hidden="true"
-      />
-      <div className="relative mx-auto flex max-w-4xl flex-col items-center px-6 pt-28 pb-24 text-center sm:pt-36 sm:pb-32">
-        <span className="mb-6 rounded-full border border-amber-400/30 bg-amber-400/10 px-4 py-1.5 text-xs font-semibold tracking-widest text-amber-300 uppercase">
-          Private Discord Community
-        </span>
-        <h1 className="text-4xl leading-tight font-extrabold tracking-tight text-white sm:text-6xl">
-          Close bigger deals.
-          <br />
-          <span className="text-amber-400">Every single week.</span>
-        </h1>
-        <p className="mt-6 max-w-2xl text-lg text-zinc-400 sm:text-xl">
-          The Closing Room is a private community of high-ticket closers with
-          live coaching, real call reviews, and a proven playbook — inside
-          Discord, working for you every day.
-        </p>
-        <a
-          href="#pricing"
-          className="mt-10 rounded-xl bg-amber-400 px-8 py-4 text-lg font-bold text-zinc-950 shadow-lg shadow-amber-400/25 transition hover:bg-amber-300"
-        >
-          Join The Closing Room
-        </a>
-        <p className="mt-4 text-sm text-zinc-500">
-          Instant access after checkout · Cancel monthly anytime
-        </p>
+    <section className="border-b border-line">
+      <div className="mx-auto grid max-w-6xl gap-14 px-6 pt-20 pb-16 sm:pt-28 sm:pb-24 lg:grid-cols-[1fr_240px] lg:gap-20">
+        <div>
+          <p className="text-xs font-semibold tracking-[0.25em] text-brass uppercase">
+            A private community for high-ticket closers
+          </p>
+          <h1 className="font-display mt-6 text-5xl leading-[1.05] font-light tracking-tight text-bone sm:text-7xl">
+            Close bigger deals,
+            <br />
+            <em className="font-normal text-brass">more often.</em>
+          </h1>
+          <p className="mt-8 max-w-xl text-lg leading-relaxed text-muted">
+            Live coaching, real call reviews, and a proven playbook — with the
+            closers who use it every day. All inside one Discord server.
+          </p>
+          <div className="mt-10 flex flex-wrap items-center gap-6">
+            <a
+              href="#pricing"
+              className="rounded-none bg-bone px-8 py-4 text-base font-semibold text-ink transition-colors hover:bg-white"
+            >
+              Join The Closing Room
+            </a>
+            <a
+              href="#inside"
+              className="text-sm font-medium text-muted underline decoration-line underline-offset-4 transition-colors hover:text-bone"
+            >
+              See what&rsquo;s inside
+            </a>
+          </div>
+        </div>
+        <ul className="flex flex-row gap-10 lg:flex-col lg:justify-end lg:gap-8 lg:border-l lg:border-line lg:pl-8">
+          {META.map(([label, value]) => (
+            <li key={label}>
+              <p className="text-xs tracking-[0.15em] text-muted uppercase">{label}</p>
+              <p className="font-display mt-1 text-xl text-bone italic">{value}</p>
+            </li>
+          ))}
+        </ul>
       </div>
     </section>
   )

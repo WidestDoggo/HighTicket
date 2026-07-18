@@ -33,8 +33,20 @@ sells and links out. No backend, no auth, no data collection.
 
 ## Design direction
 
-Dark, high-contrast, conversion-focused. Zinc-950 background, white/zinc text,
-amber accent for CTAs. Generous spacing, big type in the hero, no clutter.
+Dark editorial, high-contrast, conversion-focused. The design system is synced
+to the user's Claude Design ("Design System") project via DesignSync — keep the
+two in step when tokens or components change.
+
+Tokens (defined in `src/index.css` `@theme`):
+- Colors: `ink` #0d0c0a (bg), `panel` #131210, `line` #292620 (hairlines),
+  `bone` #efe9dc (text + primary buttons), `muted` #9c9482, `brass` #c9a868 (accent)
+- Type: `font-display` Fraunces (light weight, italics for emphasis),
+  `font-sans` Inter (body). Loaded from Google Fonts in `index.html`.
+
+Rules: sharp corners (no border radius on buttons/cards), hairline `line`
+borders between sections, uppercase letter-spaced brass overlines, numbered
+editorial lists over icon card grids, the Lifetime pricing card inverts to a
+bone background. No glow gradients, no emoji, no rounded glassy cards.
 
 ## Decisions pending (update this file when they lock)
 

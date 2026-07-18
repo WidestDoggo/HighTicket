@@ -27,26 +27,29 @@ const QUESTIONS = [
 
 export default function Faq() {
   return (
-    <section className="border-t border-zinc-900 bg-zinc-950 py-20 sm:py-28">
-      <div className="mx-auto max-w-3xl px-6">
-        <h2 className="text-center text-3xl font-extrabold tracking-tight text-white sm:text-4xl">
-          Questions, answered
-        </h2>
-        <div className="mt-12 divide-y divide-zinc-800 rounded-2xl border border-zinc-800 bg-zinc-900/50">
+    <section className="border-b border-line">
+      <div className="mx-auto grid max-w-6xl gap-12 px-6 py-16 sm:py-24 lg:grid-cols-[280px_1fr] lg:gap-20">
+        <div className="lg:sticky lg:top-12 lg:self-start">
+          <p className="text-xs font-semibold tracking-[0.25em] text-brass uppercase">
+            FAQ
+          </p>
+          <h2 className="font-display mt-4 text-3xl font-light text-bone sm:text-4xl">
+            Questions, <em>answered.</em>
+          </h2>
+        </div>
+        <div>
           {QUESTIONS.map((item) => (
-            <details key={item.q} className="group px-6 py-5">
-              <summary className="flex cursor-pointer list-none items-center justify-between gap-4 text-base font-semibold text-white [&::-webkit-details-marker]:hidden">
+            <details key={item.q} className="group border-t border-line py-6 first:border-t-0 first:pt-0">
+              <summary className="flex cursor-pointer list-none items-baseline justify-between gap-6 text-lg font-semibold text-bone [&::-webkit-details-marker]:hidden">
                 {item.q}
                 <span
-                  className="text-xl leading-none text-amber-400 transition-transform group-open:rotate-45"
+                  className="font-display text-xl text-brass italic transition-transform group-open:rotate-45"
                   aria-hidden="true"
                 >
                   +
                 </span>
               </summary>
-              <p className="mt-3 text-sm leading-relaxed text-zinc-400">
-                {item.a}
-              </p>
+              <p className="mt-4 max-w-xl leading-relaxed text-muted">{item.a}</p>
             </details>
           ))}
         </div>
