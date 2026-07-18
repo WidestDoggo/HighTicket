@@ -1,6 +1,7 @@
 import Hero from './components/Hero.jsx'
 import Offer from './components/Offer.jsx'
 import Pricing from './components/Pricing.jsx'
+import Faq from './components/Faq.jsx'
 
 export default function App() {
   return (
@@ -8,6 +9,7 @@ export default function App() {
       <Hero />
       <Offer />
       <Pricing />
+      <Faq />
     </main>
   )
 }
