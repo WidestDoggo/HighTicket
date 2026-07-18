@@ -19,3 +19,6 @@ npm-debug.log*
 
 # Deploy
 .vercel
+
+.vercel
+.env*
