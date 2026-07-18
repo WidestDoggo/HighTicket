@@ -1,0 +1,28 @@
+<!-- @dsCard group="Components" -->
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Numbered list row</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+<style>
+  :root { --ink:#0d0c0a; --line:#292620; --bone:#efe9dc; --muted:#9c9482; --brass:#c9a868; }
+  body { margin:0; padding:32px; background:var(--ink); font-family:'Inter',system-ui,sans-serif; }
+  ol { list-style:none; margin:0; padding:0; max-width:640px; }
+  li { display:grid; grid-template-columns:64px 1fr; gap:24px; padding:28px 0; border-top:1px solid var(--line); }
+  li:first-child { border-top:0; padding-top:0; }
+  .num { font-family:'Fraunces',Georgia,serif; font-style:italic; font-size:14px; color:var(--brass); }
+  h3 { margin:0; font-size:18px; font-weight:600; color:var(--bone); }
+  p { margin:8px 0 0; font-size:15px; line-height:1.6; color:var(--muted); max-width:32em; }
+</style>
+</head>
+<body>
+  <ol>
+    <li><span class="num">01</span><div><h3>Weekly live coaching calls</h3><p>Group coaching every week on objection handling, discovery, and closing frameworks.</p></div></li>
+    <li><span class="num">02</span><div><h3>Real call reviews</h3><p>Post your sales calls and get them broken down line by line.</p></div></li>
+  </ol>
+</body>
+</html>

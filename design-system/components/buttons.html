@@ -1,0 +1,35 @@
+<!-- @dsCard group="Components" -->
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Buttons</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+<style>
+  :root { --ink:#0d0c0a; --line:#292620; --bone:#efe9dc; --muted:#9c9482; --brass:#c9a868; }
+  body { margin:0; padding:32px; background:var(--ink); font-family:'Inter',system-ui,sans-serif; }
+  .row { display:flex; flex-wrap:wrap; gap:20px; align-items:center; }
+  .btn { display:inline-block; padding:16px 32px; font-size:16px; font-weight:600; text-decoration:none; border-radius:0; transition:all .15s; }
+  .btn-primary { background:var(--bone); color:var(--ink); }
+  .btn-primary:hover { background:#fff; }
+  .btn-outline { border:1px solid var(--line); color:var(--bone); }
+  .btn-outline:hover { border-color:var(--brass); color:var(--brass); }
+  .btn-disabled { border:1px solid var(--line); color:rgba(156,148,130,.6); cursor:not-allowed; }
+  .btn-pill { border:1px solid var(--line); border-radius:999px; padding:8px 20px; font-size:14px; font-weight:500; color:var(--bone); }
+  .btn-pill:hover { border-color:var(--brass); color:var(--brass); }
+  .note { margin-top:20px; font-size:12px; color:var(--muted); }
+</style>
+</head>
+<body>
+  <div class="row">
+    <a href="#" class="btn btn-primary">Join The Closing Room</a>
+    <a href="#" class="btn btn-outline">Join Monthly — $97/mo</a>
+    <span class="btn btn-disabled">Coming soon</span>
+    <a href="#" class="btn-pill">Join</a>
+  </div>
+  <p class="note">Primary (bone) · Outline (hairline, brass on hover) · Disabled (used while checkout URLs are empty) · Nav pill — the only rounded element in the system.</p>
+</body>
+</html>

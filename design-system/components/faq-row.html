@@ -1,0 +1,33 @@
+<!-- @dsCard group="Components" -->
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>FAQ row</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+<style>
+  :root { --ink:#0d0c0a; --line:#292620; --bone:#efe9dc; --muted:#9c9482; --brass:#c9a868; }
+  body { margin:0; padding:32px; background:var(--ink); font-family:'Inter',system-ui,sans-serif; }
+  details { border-top:1px solid var(--line); padding:22px 0; max-width:640px; }
+  details:first-of-type { border-top:0; padding-top:0; }
+  summary { display:flex; justify-content:space-between; align-items:baseline; gap:24px; cursor:pointer; list-style:none; font-size:18px; font-weight:600; color:var(--bone); }
+  summary::-webkit-details-marker { display:none; }
+  .mark { font-family:'Fraunces',Georgia,serif; font-style:italic; font-size:20px; color:var(--brass); transition:transform .15s; }
+  details[open] .mark { transform:rotate(45deg); }
+  p { margin:14px 0 0; font-size:15px; line-height:1.6; color:var(--muted); max-width:34em; }
+</style>
+</head>
+<body>
+  <details open>
+    <summary>What happens right after I pay? <span class="mark">+</span></summary>
+    <p>Checkout runs through Whop. The moment payment clears, Whop sends you a Discord invite and assigns your member role automatically.</p>
+  </details>
+  <details>
+    <summary>Can I cancel the monthly plan? <span class="mark">+</span></summary>
+    <p>Yes, anytime, from your Whop account in two clicks.</p>
+  </details>
+</body>
+</html>

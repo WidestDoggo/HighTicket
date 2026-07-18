@@ -1,0 +1,32 @@
+<!-- @dsCard group="Foundations" -->
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Colors</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+<style>
+  :root { --ink:#0d0c0a; --panel:#131210; --line:#292620; --bone:#efe9dc; --muted:#9c9482; --brass:#c9a868; }
+  body { margin:0; padding:32px; background:var(--ink); color:var(--bone); font-family:'Inter',system-ui,sans-serif; }
+  .grid { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; }
+  .swatch { border:1px solid var(--line); }
+  .chip { height:72px; }
+  .meta { padding:10px 12px; font-size:12px; }
+  .meta strong { display:block; font-weight:600; }
+  .meta span { color:var(--muted); }
+</style>
+</head>
+<body>
+  <div class="grid">
+    <div class="swatch"><div class="chip" style="background:#0d0c0a"></div><div class="meta"><strong>ink</strong><span>#0d0c0a · page bg</span></div></div>
+    <div class="swatch"><div class="chip" style="background:#131210"></div><div class="meta"><strong>panel</strong><span>#131210 · card bg</span></div></div>
+    <div class="swatch"><div class="chip" style="background:#292620"></div><div class="meta"><strong>line</strong><span>#292620 · hairlines</span></div></div>
+    <div class="swatch"><div class="chip" style="background:#efe9dc"></div><div class="meta"><strong>bone</strong><span>#efe9dc · text, primary CTA</span></div></div>
+    <div class="swatch"><div class="chip" style="background:#9c9482"></div><div class="meta"><strong>muted</strong><span>#9c9482 · secondary text</span></div></div>
+    <div class="swatch"><div class="chip" style="background:#c9a868"></div><div class="meta"><strong>brass</strong><span>#c9a868 · accent</span></div></div>
+  </div>
+</body>
+</html>

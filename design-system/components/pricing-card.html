@@ -1,0 +1,52 @@
+<!-- @dsCard group="Components" -->
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Pricing cards</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+<style>
+  :root { --ink:#0d0c0a; --panel:#131210; --line:#292620; --bone:#efe9dc; --muted:#9c9482; --brass:#c9a868; }
+  body { margin:0; padding:32px; background:var(--ink); font-family:'Inter',system-ui,sans-serif; }
+  .grid { display:grid; grid-template-columns:1fr 1fr; gap:24px; max-width:820px; }
+  .card { display:flex; flex-direction:column; padding:40px; }
+  .card.dark { background:var(--panel); border:1px solid var(--line); color:var(--bone); }
+  .card.light { background:var(--bone); color:var(--ink); }
+  .tier-row { display:flex; justify-content:space-between; align-items:baseline; }
+  .tier { font-size:11px; font-weight:600; letter-spacing:.25em; text-transform:uppercase; }
+  .badge { font-family:'Fraunces',Georgia,serif; font-style:italic; font-size:14px; }
+  .price { font-family:'Fraunces',Georgia,serif; font-weight:300; font-size:56px; letter-spacing:-0.01em; margin-top:20px; }
+  .price small { font-family:'Inter',sans-serif; font-size:15px; font-weight:400; letter-spacing:0; margin-left:8px; }
+  .dark .price small { color:var(--muted); }
+  .light .price small { color:rgba(13,12,10,.6); }
+  ul { list-style:none; margin:28px 0 0; padding:28px 0 0; flex:1; font-size:15px; line-height:2.1; }
+  .dark ul { border-top:1px solid var(--line); color:var(--muted); }
+  .light ul { border-top:1px solid rgba(13,12,10,.15); color:rgba(13,12,10,.8); }
+  li::before { content:"—"; font-family:'Fraunces',Georgia,serif; font-style:italic; margin-right:12px; }
+  .dark li::before { color:var(--brass); }
+  .light li::before { color:rgba(13,12,10,.5); }
+  .cta { display:block; margin-top:36px; padding:16px; text-align:center; font-size:16px; font-weight:600; text-decoration:none; }
+  .dark .cta { background:var(--bone); color:var(--ink); }
+  .light .cta { background:var(--ink); color:var(--bone); }
+</style>
+</head>
+<body>
+  <div class="grid">
+    <div class="card dark">
+      <div class="tier-row"><span class="tier">Monthly</span></div>
+      <div class="price">$97<small>per month</small></div>
+      <ul><li>Full access to every channel</li><li>Weekly live coaching calls</li><li>Cancel anytime</li></ul>
+      <a href="#" class="cta">Join Monthly</a>
+    </div>
+    <div class="card light">
+      <div class="tier-row"><span class="tier">Lifetime</span><span class="badge">Best value</span></div>
+      <div class="price">$997<small>one-time</small></div>
+      <ul><li>Everything in Monthly</li><li>Pay once, never again</li><li>Lifetime member role</li></ul>
+      <a href="#" class="cta">Join Lifetime</a>
+    </div>
+  </div>
+</body>
+</html>

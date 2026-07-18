@@ -1,0 +1,27 @@
+<!-- @dsCard group="Foundations" -->
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Typography</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+<style>
+  :root { --ink:#0d0c0a; --line:#292620; --bone:#efe9dc; --muted:#9c9482; --brass:#c9a868; }
+  body { margin:0; padding:32px; background:var(--ink); color:var(--bone); font-family:'Inter',system-ui,sans-serif; }
+  .overline { font-size:11px; font-weight:600; letter-spacing:.25em; text-transform:uppercase; color:var(--brass); margin:0 0 16px; }
+  h1 { font-family:'Fraunces',Georgia,serif; font-weight:300; font-size:56px; line-height:1.05; letter-spacing:-0.01em; margin:0; }
+  h1 em { font-style:italic; font-weight:400; color:var(--brass); }
+  .label { font-size:11px; color:var(--muted); letter-spacing:.15em; text-transform:uppercase; margin:32px 0 8px; padding-top:24px; border-top:1px solid var(--line); }
+  .body { font-size:17px; line-height:1.65; color:var(--muted); max-width:36em; margin:0; }
+</style>
+</head>
+<body>
+  <p class="overline">Overline · Inter 600, tracked, brass</p>
+  <h1>Close bigger deals,<br /><em>more often.</em></h1>
+  <p class="label">Display · Fraunces Light, italics for emphasis</p>
+  <p class="body">Body — Inter Regular in muted. Live coaching, real call reviews, and a proven playbook, with the closers who use it every day.</p>
+</body>
+</html>
