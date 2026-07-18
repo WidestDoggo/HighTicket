@@ -1,0 +1,123 @@
+{
+  "roles": [
+    { "name": "Coach", "color": "#C9A868", "hoist": true, "mentionable": true },
+    { "name": "Lifetime", "color": "#EFE9DC", "hoist": true, "mentionable": false },
+    { "name": "Member", "color": "#9C9482", "hoist": true, "mentionable": false }
+  ],
+  "categories": [
+    {
+      "name": "START HERE",
+      "channels": [
+        {
+          "name": "welcome",
+          "type": "text",
+          "topic": "You made it. Read this first.",
+          "visibleTo": ["@everyone"],
+          "postableBy": ["Coach"]
+        },
+        {
+          "name": "start-here",
+          "type": "text",
+          "topic": "Five-minute tour of the server: where everything lives and what to do first.",
+          "visibleTo": ["@everyone"],
+          "postableBy": ["Coach"]
+        },
+        {
+          "name": "rules",
+          "type": "text",
+          "topic": "House rules. Short list, firmly enforced.",
+          "visibleTo": ["@everyone"],
+          "postableBy": ["Coach"]
+        }
+      ]
+    },
+    {
+      "name": "COMMUNITY",
+      "channels": [
+        {
+          "name": "introductions",
+          "type": "text",
+          "topic": "Who you are, what you sell, what you want to fix.",
+          "visibleTo": ["Member", "Lifetime", "Coach"]
+        },
+        {
+          "name": "general",
+          "type": "text",
+          "topic": "The room. Talk shop.",
+          "visibleTo": ["Member", "Lifetime", "Coach"]
+        },
+        {
+          "name": "wins",
+          "type": "text",
+          "topic": "Closed a deal? Post it. Numbers welcome.",
+          "visibleTo": ["Member", "Lifetime", "Coach"]
+        },
+        {
+          "name": "lifetime-lounge",
+          "type": "text",
+          "topic": "Lifetime members only.",
+          "visibleTo": ["Lifetime", "Coach"]
+        }
+      ]
+    },
+    {
+      "name": "COACHING",
+      "channels": [
+        {
+          "name": "ask-a-coach",
+          "type": "text",
+          "topic": "Stuck on a deal? Ask. Coaches answer daily.",
+          "visibleTo": ["Member", "Lifetime", "Coach"]
+        },
+        {
+          "name": "call-reviews",
+          "type": "text",
+          "topic": "Post a recording or transcript of your sales call for a line-by-line breakdown.",
+          "visibleTo": ["Member", "Lifetime", "Coach"]
+        },
+        {
+          "name": "accountability",
+          "type": "text",
+          "topic": "Weekly targets and public check-ins. Say what you'll close, then close it.",
+          "visibleTo": ["Member", "Lifetime", "Coach"]
+        }
+      ]
+    },
+    {
+      "name": "LIBRARY",
+      "channels": [
+        {
+          "name": "frameworks",
+          "type": "text",
+          "topic": "The playbook: discovery, objection handling, closing frameworks.",
+          "visibleTo": ["Member", "Lifetime", "Coach"],
+          "postableBy": ["Coach"]
+        },
+        {
+          "name": "scripts",
+          "type": "text",
+          "topic": "Scripts and talk tracks, ready to steal.",
+          "visibleTo": ["Member", "Lifetime", "Coach"],
+          "postableBy": ["Coach"]
+        },
+        {
+          "name": "recordings",
+          "type": "text",
+          "topic": "Every past coaching session, newest first.",
+          "visibleTo": ["Member", "Lifetime", "Coach"],
+          "postableBy": ["Coach"]
+        }
+      ]
+    },
+    {
+      "name": "CALLS",
+      "channels": [
+        {
+          "name": "Weekly Coaching Call",
+          "type": "voice",
+          "visibleTo": ["Member", "Lifetime", "Coach"]
+        }
+      ]
+    }
+  ]
+}
